@@ -1,0 +1,12 @@
+# data (too large for GitHub) and generated files
+dataset/*.csv
+*.pkl
+*.joblib
+run.log
+
+# python / notebooks / editors
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.DS_Store

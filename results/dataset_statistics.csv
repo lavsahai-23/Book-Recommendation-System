@@ -1,0 +1,14 @@
+,value
+raw_books,271360
+raw_users,278858
+raw_ratings,1149780
+clean_books,270928
+ratings_after_cleaning,1030974
+explicit_ratings,383786
+implicit_interactions,647188
+filtered_ratings,226955
+filtered_users,16495
+filtered_books,42632
+train_rows,179822
+test_rows,45403
+test_rows_dropped_unseen_book,1730
