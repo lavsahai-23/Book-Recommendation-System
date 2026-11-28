@@ -1,6 +1,5 @@
 # dataset/
 
-Place the three original files here (they are NOT committed to GitHub because of their size):
 
 - `Books.csv`
 - `Users.csv`
